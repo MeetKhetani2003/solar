@@ -9,7 +9,7 @@ import { productsData } from "@/lib/products";
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
-  const staticRoutes = [
+  const staticRoutes: MetadataRoute.Sitemap = [
     "",
     "/about",
     "/contact",
@@ -19,14 +19,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ].map((route) => ({
     url: `${SITE_URL}${route}`,
     lastModified: now,
-    changeFrequency: route === "" ? "weekly" : "monthly" as any,
+    changeFrequency: (route === "" ? "weekly" : "monthly") as "weekly" | "monthly",
     priority: route === "" ? 1.0 : 0.8,
   }));
 
-  const productRoutes = productsData.map((product) => ({
+  const productRoutes: MetadataRoute.Sitemap = productsData.map((product) => ({
     url: `${SITE_URL}/products/${product.slug}`,
     lastModified: now,
-    changeFrequency: "monthly" as any,
+    changeFrequency: "monthly" as const,
     priority: 0.9,
   }));
 
