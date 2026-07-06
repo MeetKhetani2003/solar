@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/schemas";
+import { productsData } from "@/lib/products";
 
 /**
  * Dynamic sitemap for Radha Solar.
@@ -8,66 +9,26 @@ import { SITE_URL } from "@/lib/schemas";
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
-  return [
-    {
-      url: SITE_URL,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${SITE_URL}/#products`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/#solar-dryer`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/#solar-vegetable-dryer`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/#solar-fruit-dryer`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/#solar-herb-dryer`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/#solar-sludge-dryer`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${SITE_URL}/#solar-parabolic-cooker`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/#industrial-solar-dryer`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${SITE_URL}/#biomass-equipment`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-  ];
+  const staticRoutes = [
+    "",
+    "/about",
+    "/contact",
+    "/gallery",
+    "/products",
+    "/quality"
+  ].map((route) => ({
+    url: `${SITE_URL}${route}`,
+    lastModified: now,
+    changeFrequency: route === "" ? "weekly" : "monthly" as any,
+    priority: route === "" ? 1.0 : 0.8,
+  }));
+
+  const productRoutes = productsData.map((product) => ({
+    url: `${SITE_URL}/products/${product.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly" as any,
+    priority: 0.9,
+  }));
+
+  return [...staticRoutes, ...productRoutes];
 }

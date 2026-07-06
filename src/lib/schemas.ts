@@ -1,5 +1,5 @@
 // ─── Site-wide constants ────────────────────────────────────────────────────
-export const SITE_URL = "https://radhasolar.com";
+export const SITE_URL = "https://sundryer.in";
 export const SITE_NAME = "Radha Solar";
 export const SITE_DESCRIPTION =
   "Advanced Solar Drying & Thermal Solutions Designed For Agriculture, Food Processing, Industrial Manufacturing, and Sustainable Production. 25+ Years of Excellence, 1000+ Installations, 20+ Countries Served.";

@@ -154,7 +154,7 @@ export const metadata: Metadata = {
 
   // ── Verification (add your codes here) ───────────────────────────────────
   verification: {
-    // google: "YOUR_GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE",
+    google: "osNuEAe0F2saRr6bLJ7f1BC10VzyakDzRx688NpBMIA",
     // yandex: "YOUR_YANDEX_VERIFICATION_CODE",
     // bing: "YOUR_BING_VERIFICATION_CODE",
   },
