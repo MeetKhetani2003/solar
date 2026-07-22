@@ -79,15 +79,6 @@ export const metadata: Metadata = {
   category: "Industrial Manufacturing",
   classification: "Industrial Solar Thermal Equipment",
 
-  // ── Canonical & Alternates ────────────────────────────────────────────────
-  alternates: {
-    canonical: "/",
-    languages: {
-      "en-US": "/",
-      "en-IN": "/",
-    },
-  },
-
   // ── Robots ────────────────────────────────────────────────────────────────
   robots: {
     index: true,
@@ -178,11 +169,6 @@ export default function RootLayout({
           href="https://fonts.gstatic.com"
           crossOrigin="anonymous"
         />
-
-        {/* Canonical hint for crawlers (Next.js also injects canonical via metadata) */}
-        <link rel="canonical" href={SITE_URL} />
-
-
 
         {/* Geo / local SEO meta tags */}
         <meta name="geo.region" content="IN-GJ" />
