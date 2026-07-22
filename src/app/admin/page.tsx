@@ -17,6 +17,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { logoutAction } from "./login/actions";
 
 // Helper to extract YouTube video ID for previewing
 function getYouTubeId(url: string): string | null {
@@ -211,7 +212,7 @@ export default function AdminPage() {
                 Manage YouTube video reels and custom gallery images for each product.
               </p>
             </div>
-            <div>
+            <div className="flex items-center gap-4">
               <Link
                 href="/gallery"
                 className="inline-flex items-center gap-2 px-6 py-3 border border-border/80 hover:border-primary text-foreground hover:text-primary rounded-full transition-all text-sm font-semibold font-sans shadow-sm"
@@ -219,6 +220,14 @@ export default function AdminPage() {
                 View Public Gallery
                 <ExternalLink className="w-4 h-4" />
               </Link>
+              <form action={logoutAction}>
+                <button
+                  type="submit"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-red-500/10 border border-red-500/20 hover:bg-red-500/20 text-red-400 hover:text-red-300 rounded-full transition-all text-sm font-semibold font-sans shadow-sm"
+                >
+                  Logout
+                </button>
+              </form>
             </div>
           </div>
 
