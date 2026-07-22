@@ -21,6 +21,19 @@ export async function submitInquiryAction(prevState: unknown, formData: FormData
   }
 
   try {
+    const { connectDB } = await import("@/lib/db");
+    const Inquiry = (await import("@/lib/models/Inquiry")).default;
+
+    await connectDB();
+    await Inquiry.create({
+      name,
+      email,
+      phone,
+      company,
+      product,
+      message,
+    });
+
     const emailUser = process.env.EMAIL_USER;
     const emailPass = process.env.EMAIL_PASS;
 

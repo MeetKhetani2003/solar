@@ -7,6 +7,7 @@ import { MapPin, Phone, Mail, Clock, Send, CheckCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import LenisProvider from "@/components/LenisProvider";
+import { submitInquiryAction } from "@/app/actions/inquiry";
 
 const contactDetails = [
   {
@@ -66,14 +67,41 @@ export default function ContactPage() {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    // Simulate submission
-    setTimeout(() => {
+
+    const formData = new FormData();
+    formData.append("name", form.name);
+    formData.append("email", form.email);
+    formData.append("phone", form.phone);
+    formData.append("company", form.company);
+    formData.append("product", form.inquiry);
+    formData.append("message", form.message);
+
+    try {
+      const response = await submitInquiryAction(null, formData);
       setLoading(false);
-      setSubmitted(true);
-    }, 1200);
+
+      if (response.success) {
+        setSubmitted(true);
+        const waText = `Hello! I would like to inquire about ${form.inquiry}.
+Name: ${form.name}
+Email: ${form.email}
+Phone: ${form.phone}
+Company: ${form.company || "N/A"}
+
+Message:
+${form.message}`;
+        
+        window.open(`https://wa.me/919888897248?text=${encodeURIComponent(waText)}`, "_blank");
+      } else {
+        alert(response.error || "Something went wrong.");
+      }
+    } catch (err) {
+      setLoading(false);
+      alert("An error occurred while submitting.");
+    }
   };
 
   return (

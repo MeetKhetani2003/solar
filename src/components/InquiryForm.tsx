@@ -35,6 +35,23 @@ export default function InquiryForm({ productName }: InquiryFormProps) {
       const response = await submitInquiryAction(null, formData);
       setResult(response);
       if (response.success) {
+        const name = formData.get("name") as string;
+        const email = formData.get("email") as string;
+        const phone = formData.get("phone") as string;
+        const company = formData.get("company") as string;
+        const message = formData.get("message") as string;
+
+        const waText = `Hello! I would like to inquire about ${productName}.
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Company: ${company || "N/A"}
+
+Message:
+${message}`;
+        
+        window.open(`https://wa.me/919888897248?text=${encodeURIComponent(waText)}`, "_blank");
+
         (event.target as HTMLFormElement).reset();
         // Close modal after success notification has been shown
         setTimeout(() => {
