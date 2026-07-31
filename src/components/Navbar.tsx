@@ -62,11 +62,10 @@ export default function Navbar() {
       >
         <div className="container mx-auto px-4 sm:px-6 max-w-7xl">
           <div
-            className={`flex items-center justify-between rounded-full transition-all duration-500 px-4 sm:px-6 py-3 ${
-              scrolled || !isHome
-                ? "bg-background/90 backdrop-blur-xl border border-border shadow-lg"
-                : "bg-transparent"
-            }`}
+            className={`flex items-center justify-between rounded-full transition-all duration-500 px-4 sm:px-6 py-3 ${scrolled || !isHome
+              ? "bg-background/90 backdrop-blur-xl border border-border shadow-lg"
+              : "bg-transparent"
+              }`}
           >
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 rounded-full" aria-label="Radha Solar Energy Cell — homepage">
@@ -82,9 +81,7 @@ export default function Navbar() {
                 <span className={`font-heading font-black text-xl md:text-2xl leading-none tracking-tighter transition-colors duration-500 ${isTransparent ? "text-white drop-shadow-md" : "text-foreground"}`}>
                   RADHA <span className="text-primary">SOLAR</span>
                 </span>
-                <span className="text-[9px] md:text-[10px] font-sans font-extrabold tracking-[0.25em] text-primary leading-none mt-1.5 uppercase">
-                  ENERGY CELL
-                </span>
+
               </div>
             </Link>
 
@@ -103,13 +100,12 @@ export default function Navbar() {
                   onClick={() => setProductsOpen((o) => !o)}
                   aria-haspopup="true"
                   aria-expanded={productsOpen}
-                  className={`flex items-center gap-1.5 text-sm font-sans font-semibold tracking-wide transition-colors duration-300 relative group focus:outline-none focus-visible:underline ${
-                    isTransparent
-                      ? "text-white/90 drop-shadow-md hover:text-white"
-                      : isProductsActive
+                  className={`flex items-center gap-1.5 text-sm font-sans font-semibold tracking-wide transition-colors duration-300 relative group focus:outline-none focus-visible:underline ${isTransparent
+                    ? "text-white/90 drop-shadow-md hover:text-white"
+                    : isProductsActive
                       ? "text-primary"
                       : "text-foreground/80 hover:text-primary"
-                  }`}
+                    }`}
                 >
                   Products
                   <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-300 ${productsOpen ? "rotate-180" : ""}`} aria-hidden="true" />
@@ -361,9 +357,8 @@ function NavLink({
   return (
     <Link
       href={href}
-      className={`text-sm font-sans font-semibold tracking-wide transition-colors duration-300 relative group focus:outline-none focus-visible:underline ${
-        isTransparent ? "text-white/90 drop-shadow-md hover:text-white" : isActive ? "text-primary" : "text-foreground/80 hover:text-primary"
-      }`}
+      className={`text-sm font-sans font-semibold tracking-wide transition-colors duration-300 relative group focus:outline-none focus-visible:underline ${isTransparent ? "text-white/90 drop-shadow-md hover:text-white" : isActive ? "text-primary" : "text-foreground/80 hover:text-primary"
+        }`}
       aria-current={isActive ? "page" : undefined}
     >
       {label}
