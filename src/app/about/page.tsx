@@ -10,10 +10,10 @@ import LenisProvider from "@/components/LenisProvider";
 export const metadata: Metadata = {
   title: "About Us | Radha Solar — Solar Products Manufacturer Since 2007",
   description:
-    "Learn about Radha Solar Energy Cell — ISO 9001:2008 certified, MSME approved solar products manufacturer in Ludhiana Punjab. Established 2007. Solar PV Grid & Off-Grid specialists with 700+ rooftop installations.",
+    "Learn about Radha Solar — ISO 9001:2008 certified, MSME approved solar products manufacturer in Ludhiana Punjab. Established 2007. Solar PV Grid & Off-Grid specialists with 700+ rooftop installations.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About Radha Solar Energy Cell | Solar Products Manufacturer Ludhiana India",
+    title: "About Radha Solar | Solar Products Manufacturer Ludhiana India",
     description:
       "Established 2007 in Ludhiana Punjab. ISO 9001:2008 & MSME certified. Solar dryers, parabolic cookers, PV grid systems. 700+ rooftop installations, 4300+ street lights, 5.25 MW grid project.",
     url: "/about",
@@ -45,8 +45,7 @@ export default function AboutPage() {
               Who We Are
             </p>
             <h1 className="font-heading text-5xl md:text-7xl lg:text-[6rem] font-bold text-background tracking-tight leading-[1.05] mb-6">
-              About Radha{" "}
-              <span className="text-primary">Energy Cell</span>
+              About <span className="text-primary">Radha Solar</span>
             </h1>
             <p className="font-sans text-xl md:text-2xl text-background/60 leading-relaxed max-w-3xl">
               Market leader in solar products and equipment. ISO 9001:2008 certified manufacturer

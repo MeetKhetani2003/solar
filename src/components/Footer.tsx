@@ -87,7 +87,7 @@ export default function Footer() {
     <footer
       id="footer"
       className="relative bg-foreground text-background overflow-hidden"
-      aria-label="Radha Solar Energy Cell footer"
+      aria-label="Radha Solar footer"
     >
       {/* Top glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80vw] h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
@@ -106,7 +106,7 @@ export default function Footer() {
                 <div className="relative w-11 h-11 overflow-hidden rounded-full border border-primary/20 bg-white flex shrink-0 shadow-md">
                   <Image
                     src="/logo.png"
-                    alt="Radha Solar Energy Cell — Solar Products Manufacturer Ludhiana Punjab India"
+                    alt="Radha Solar — Solar Products Manufacturer Ludhiana Punjab India"
                     fill
                     className="object-cover p-1"
                   />
@@ -120,7 +120,7 @@ export default function Footer() {
                   RADHA <span className="text-primary">SOLAR</span>
                 </span>
                 <span className="text-[10px] font-sans font-extrabold tracking-[0.25em] text-primary leading-none mt-1.5 uppercase">
-                  ENERGY CELL
+                  
                 </span>
               </div>
             </div>
@@ -148,7 +148,7 @@ export default function Footer() {
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`Radha Solar Energy Cell on ${label}`}
+                  aria-label={`Radha Solar on ${label}`}
                   className="w-9 h-9 rounded-full border border-background/15 flex items-center justify-center text-background/50 hover:border-primary hover:text-primary hover:bg-primary/10 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-primary/50"
                 >
                   <Icon className="w-4 h-4" aria-hidden="true" />
@@ -198,7 +198,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-start gap-4 group focus:outline-none"
-              aria-label="Radha Solar Energy Cell location in Ludhiana Punjab India"
+              aria-label="Radha Solar location in Ludhiana Punjab India"
             >
               <div className="w-10 h-10 rounded-xl bg-primary/15 flex items-center justify-center shrink-0 group-hover:bg-primary/25 transition-colors duration-300">
                 <MapPin className="w-5 h-5 text-primary" aria-hidden="true" />
@@ -214,7 +214,7 @@ export default function Footer() {
             <a
               href="tel:+919815097248"
               className="flex items-start gap-4 group focus:outline-none"
-              aria-label="Call Radha Solar Energy Cell"
+              aria-label="Call Radha Solar"
             >
               <div className="w-10 h-10 rounded-xl bg-primary/15 flex items-center justify-center shrink-0 group-hover:bg-primary/25 transition-colors duration-300">
                 <Phone className="w-5 h-5 text-primary" aria-hidden="true" />
@@ -230,7 +230,7 @@ export default function Footer() {
             <a
               href="mailto:sales@radhasolar.com"
               className="flex items-start gap-4 group focus:outline-none"
-              aria-label="Email Radha Solar Energy Cell"
+              aria-label="Email Radha Solar"
             >
               <div className="w-10 h-10 rounded-xl bg-primary/15 flex items-center justify-center shrink-0 group-hover:bg-primary/25 transition-colors duration-300">
                 <Mail className="w-5 h-5 text-primary" aria-hidden="true" />
@@ -252,7 +252,7 @@ export default function Footer() {
         <div className="container mx-auto px-4 md:px-6 max-w-[1600px] py-6">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="font-sans text-xs text-background/30 text-center sm:text-left">
-              © {new Date().getFullYear()} Radha Solar Energy Cell. All rights reserved. ISO 9001:2008 · MSME Approved · Ludhiana, Punjab, India.
+              © {new Date().getFullYear()} Radha Solar. All rights reserved. ISO 9001:2008 · MSME Approved · Ludhiana, Punjab, India.
             </p>
             <div className="flex items-center gap-1.5 text-background/25">
               <Sun className="w-3.5 h-3.5 text-primary/60" aria-hidden="true" />

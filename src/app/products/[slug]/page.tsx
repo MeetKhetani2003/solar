@@ -146,17 +146,17 @@ export default async function ProductSlugPage({
     name: product.name,
     description: product.seoDescription,
     image: `https://radhasolar.com${product.image}`,
-    brand: { "@type": "Brand", name: "Radha Solar / Radha Solar Energy Cell" },
+    brand: { "@type": "Brand", name: "Radha Solar" },
     manufacturer: {
       "@type": "Organization",
-      name: "Radha Solar Energy Cell",
+      name: "Radha Solar",
       address: { "@type": "PostalAddress", addressLocality: "Ludhiana", addressRegion: "Punjab", addressCountry: "IN" },
     },
     offers: {
       "@type": "Offer",
       availability: "https://schema.org/InStock",
       priceCurrency: "INR",
-      seller: { "@type": "Organization", name: "Radha Solar Energy Cell" },
+      seller: { "@type": "Organization", name: "Radha Solar" },
     },
     keywords: product.keywords.join(", "),
   };

@@ -68,10 +68,10 @@ export default function Navbar() {
               }`}
           >
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 rounded-full" aria-label="Radha Solar Energy Cell — homepage">
+            <Link href="/" className="flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 rounded-full" aria-label="Radha Solar — homepage">
               <div className="flex flex-col items-center shrink-0">
                 <div className="relative w-10 h-10 md:w-11 md:h-11 overflow-hidden rounded-full border border-primary/20 bg-white flex shrink-0 shadow-sm">
-                  <Image src="/logo.png" alt="Radha Solar Energy Cell — Industrial Solar Drying Solutions" fill className="object-cover p-1 hover:scale-110 transition-transform duration-500" />
+                  <Image src="/logo.png" alt="Radha Solar — Industrial Solar Drying Solutions" fill className="object-cover p-1 hover:scale-110 transition-transform duration-500" />
                 </div>
                 <span className={`text-[8px] font-mono font-bold tracking-tighter mt-0.5 uppercase transition-colors duration-500 ${isTransparent ? "text-white/80" : "text-muted-foreground"}`}>
                   Since 1997
@@ -243,7 +243,7 @@ export default function Navbar() {
               <Link href="/" className="flex items-center gap-3" onClick={() => setMobileMenuOpen(false)}>
                 <div className="flex flex-col items-center shrink-0">
                   <div className="relative w-10 h-10 overflow-hidden rounded-full border border-primary/20 bg-white shadow-sm shrink-0">
-                    <Image src="/logo.png" alt="Radha Solar Energy Cell" fill className="object-cover p-1" />
+                    <Image src="/logo.png" alt="Radha Solar" fill className="object-cover p-1" />
                   </div>
                   <span className="text-[8px] font-mono font-bold tracking-tighter mt-0.5 text-muted-foreground uppercase">
                     Since 1997
@@ -254,7 +254,7 @@ export default function Navbar() {
                     RADHA <span className="text-primary">SOLAR</span>
                   </span>
                   <span className="text-[10px] font-sans font-extrabold tracking-[0.25em] text-primary leading-none mt-1.5 uppercase">
-                    ENERGY CELL
+                    
                   </span>
                 </div>
               </Link>

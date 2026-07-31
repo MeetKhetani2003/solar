@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 /**
- * AboutSection — Full Company Profile for Radha Solar Energy Cell
+ * AboutSection — Full Company Profile for Radha Solar
  * Placed directly after Hero. Uses existing site design tokens.
  * No visual redesign — matches the established aesthetic exactly.
  */
@@ -98,7 +98,7 @@ export default function AboutSection() {
     <section
       ref={sectionRef}
       id="about"
-      aria-label="About Radha Solar Energy Cell — Solar Products Manufacturer in Ludhiana Punjab India"
+      aria-label="About Radha Solar — Solar Products Manufacturer in Ludhiana Punjab India"
       className="relative w-full bg-background text-foreground overflow-hidden border-b border-border/40"
     >
       {/* ────────────────────────────────────────────────────── */}
@@ -143,7 +143,7 @@ export default function AboutSection() {
                 transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
                 className="font-sans text-lg md:text-xl text-muted-foreground leading-relaxed mb-5"
               >
-                Radha Solar Energy Cell is a{" "}
+                Radha Solar is a{" "}
                 <strong className="text-foreground font-semibold">market leader</strong>{" "}
                 in Solar Products and Equipment — a reputed manufacturer and exporter of{" "}
                 <span className="text-foreground font-medium">Solar Parabolic Cookers, Solar Cookers, Solar Dishes,</span>{" "}
@@ -185,18 +185,18 @@ export default function AboutSection() {
                       ?.scrollIntoView({ behavior: "smooth" })
                   }
                   className="px-8 py-3 bg-primary text-primary-foreground font-sans font-bold text-sm rounded-full hover:bg-primary/90 hover:scale-105 transition-all shadow-md shadow-primary/20 focus:outline-none focus:ring-2 focus:ring-primary/50"
-                  aria-label="Explore Radha Solar Energy Cell solar products"
+                  aria-label="Explore Radha Solar solar products"
                 >
                   Explore Products
                 </button>
                 <a
                   href={`https://wa.me/919888897248?text=${encodeURIComponent(
-                    "Hello! I'd like to know more about Radha Solar Energy Cell solar products."
+                    "Hello! I'd like to know more about Radha Solar solar products."
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-8 py-3 border border-border/60 text-foreground font-sans font-bold text-sm rounded-full hover:border-primary hover:text-primary transition-all focus:outline-none focus:ring-2 focus:ring-primary/50"
-                  aria-label="Contact Radha Solar Energy Cell on WhatsApp"
+                  aria-label="Contact Radha Solar on WhatsApp"
                 >
                   Contact Us
                 </a>
@@ -307,7 +307,7 @@ export default function AboutSection() {
                 className="font-sans text-base text-background/65 leading-relaxed mb-4"
               >
                 Want to install a Solar Fruit Dryer or Solar Vegetable Dehydrator in India? We supply all types of solar dryers in bulk order quantities.{" "}
-                <strong className="text-background">RADHA SOLAR ENERGY CELL</strong>{" "}
+                <strong className="text-background">RADHA SOLAR</strong>{" "}
                 — the Solar Dryer manufacturer, supplier and exporter in India. Dry Amla, Chillies, Mushroom, Grapes, Dates, Vegetables, Mangoes and many other agro-products using{" "}
                 <span className="text-primary font-semibold">free solar energy</span>.
               </motion.p>
